@@ -1,0 +1,9 @@
+units("m")
+def path(r,h,n) = [(r*cos(2*pi*i/n),r*sin(2*pi*i/n),h) for i in range(n)]
+def oval(a,b,n) = [(a*cos(2*pi*i/n),b*sin(2*pi*i/n)) for i in range(n)]
+cocotte = revolve([(0,0),(.592,0),(.64,.001),(.679,.012),(.71,.033),(.733,.067),(.744,.109),(.747,.16),(.747,.752),(.751,.773),(.761,.782),(.761,.804),(.726,.804),(.716,.789),(.716,.15),(.708,.111),(.691,.078),(.669,.058),(.64,.046),(0,.046)],segs=104) | smooth(angle=42) | mat("PolishedCopper",color=(0.86,0.31,0.145),metallic=.84,roughness=.2)
+rim = sweep(oval(.021,.021,12),path(.741,.803,112),closed=true) | smooth() | mat("Steel",color=(.76,.72,.7),metallic=.9,roughness=.22)
+_grip = bezier([(-.728,-.13,.536),(-.81,-.117,.557),(-.885,-.25,.702),(-1.064,-.299,.754),(-1.077,-.085,.765),(-1.077,.085,.765),(-1.064,.299,.754),(-.885,.25,.702),(-.81,.117,.557),(-.728,.13,.536)],segs=30)
+earL = sweep(oval(.033,.038,12),_grip) | smooth() | mat("ForgedBrass",color=(.82,.53,.212),metallic=.86,roughness=.278)
+earR = earL | rot(0,0,180)
+band = sweep(oval(.012,.012,8),path(.749,.175,80),closed=true) | smooth() | mat("Hammered",color=(.61,.18,.085),metallic=.86,roughness=.34)

@@ -1,0 +1,671 @@
+{
+ "libraries": [
+  {
+   "repo": "sgossner/VSCO-2-CE",
+   "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+   "license": "CC0-1.0",
+   "credits": "Versilian Studios",
+   "source": "https://versilian-studios.com/vsco-community/"
+  },
+  {
+   "repo": "freepats/button-accordion-HN",
+   "commit": "d70d16456fd99305d1c24c612b205ab38846eb0f",
+   "license": "CC0-1.0",
+   "credits": "Button Accordion HN, FreePats",
+   "source": "https://github.com/freepats/button-accordion-HN"
+  }
+ ],
+ "samples": [
+  {
+   "name": "clarinet",
+   "key": 58,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+   "sha": "4ab307dd0c82ce0900eb7439bdb8d0a1008d4034"
+  },
+  {
+   "name": "clarinet",
+   "key": 62,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+   "sha": "dfffae60b3793d9687b2cb2c9b3850f593c723c6"
+  },
+  {
+   "name": "clarinet",
+   "key": 65,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav",
+   "sha": "1a445b0610a060c571574916d140344fc60922b2"
+  },
+  {
+   "name": "clarinet",
+   "key": 70,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav",
+   "sha": "c80415402c31b050eb51796e17fba541a24a57a0"
+  },
+  {
+   "name": "clarinet",
+   "key": 74,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav",
+   "sha": "9efaf747591d3c39b7b6e87a077963a1ac71ae45"
+  },
+  {
+   "name": "clarinet",
+   "key": 77,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav",
+   "sha": "9188e6eb2204ec227bac95cf254b9ce20e5d9d58"
+  },
+  {
+   "name": "clarinet",
+   "key": 82,
+   "lib": 0,
+   "path": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav",
+   "sha": "4250227b229f8f94ea73ecb3ff4e996bfa1cf91b"
+  },
+  {
+   "name": "flute",
+   "key": 72,
+   "lib": 0,
+   "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+   "sha": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa"
+  },
+  {
+   "name": "flute",
+   "key": 76,
+   "lib": 0,
+   "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+   "sha": "19c052eab97d1e823fd7d8344c05d94dc7dd4733"
+  },
+  {
+   "name": "flute",
+   "key": 81,
+   "lib": 0,
+   "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+   "sha": "1202232193c565a79618a1696913714e9fe1ad20"
+  },
+  {
+   "name": "flute",
+   "key": 84,
+   "lib": 0,
+   "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+   "sha": "5dc3e06072700651fe1844aafd304633692c6e97"
+  },
+  {
+   "name": "flute",
+   "key": 88,
+   "lib": 0,
+   "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+   "sha": "14e407aa2cfd07b98585ebf7963d3c30be6f85dc"
+  },
+  {
+   "name": "bassoon",
+   "key": 38,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_D1_v2_rr1.wav",
+   "sha": "edaa84851385133fcfff9f5c3d34d254d4254b58"
+  },
+  {
+   "name": "bassoon",
+   "key": 41,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_F1_v1_rr1.wav",
+   "sha": "538154e1284a919b92d040da9903f464bc65a82f"
+  },
+  {
+   "name": "bassoon",
+   "key": 45,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_A1_v1_rr1.wav",
+   "sha": "cd178513ae9774f303d9436a0335d7f66ae5e4f5"
+  },
+  {
+   "name": "bassoon",
+   "key": 48,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_C2_v1_rr1.wav",
+   "sha": "b79049b29c83c481c5000af8103d506cb42dd32b"
+  },
+  {
+   "name": "bassoon",
+   "key": 51,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_D#2_v2_rr1.wav",
+   "sha": "93dfa97f79e0057c227723ffd7642386070ea7e8"
+  },
+  {
+   "name": "bassoon",
+   "key": 52,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_E2_v1_rr1.wav",
+   "sha": "5a54606185a6f609b755606f19bdf5d85519bea7"
+  },
+  {
+   "name": "bassoon",
+   "key": 55,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_G2_v1_rr1.wav",
+   "sha": "4cabb830d1d6595fd57f88c214cb19fa061215d3"
+  },
+  {
+   "name": "bassoon",
+   "key": 57,
+   "lib": 0,
+   "path": "Woodwinds/Bassoon/stac/PSBassoon_A2_v1_rr1.wav",
+   "sha": "d45730d343860402cc4e32d7edb9eda1cfd41f0b"
+  },
+  {
+   "name": "oboe",
+   "key": 62,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_D3_v1_Main.wav",
+   "sha": "7aeb7ee276ed4d2beb0a23809c9172dbd60e19cc"
+  },
+  {
+   "name": "oboe",
+   "key": 65,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav",
+   "sha": "87e942dcb4b42530959fa73fa2f9136af9d53214"
+  },
+  {
+   "name": "oboe",
+   "key": 70,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav",
+   "sha": "11e415092b541e1b50288f8b6f6adab99bf78cad"
+  },
+  {
+   "name": "oboe",
+   "key": 74,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav",
+   "sha": "e6b7ae503ea74955306ab9daa98a47a5e9f829d9"
+  },
+  {
+   "name": "oboe",
+   "key": 77,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav",
+   "sha": "9deac7dbdfc715dd85fbef34d904eb271d20370f"
+  },
+  {
+   "name": "oboe",
+   "key": 82,
+   "lib": 0,
+   "path": "Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v1_Main.wav",
+   "sha": "8ba804ac6a7bdd5ef50aa6fe86fc00d0410fcde4"
+  },
+  {
+   "name": "cello",
+   "key": 43,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+   "sha": "42a2731d11a4749c3026f0618e21a8c9370c2024"
+  },
+  {
+   "name": "cello",
+   "key": 47,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+   "sha": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b"
+  },
+  {
+   "name": "cello",
+   "key": 50,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+   "sha": "8076f809d4f6a8057f3835e12d22751a25e39252"
+  },
+  {
+   "name": "cello",
+   "key": 53,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+   "sha": "78f52c49ddc8a357657d92b05cd89f15beb6c717"
+  },
+  {
+   "name": "cello",
+   "key": 57,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+   "sha": "76df6b474aff133b2ac9d96bf2466cb6fd865c72"
+  },
+  {
+   "name": "cello",
+   "key": 60,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+   "sha": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf"
+  },
+  {
+   "name": "cello",
+   "key": 64,
+   "lib": 0,
+   "path": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+   "sha": "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf"
+  },
+  {
+   "name": "violin",
+   "key": 59,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+   "sha": "3c5e8e9cc23e4832f7cd6e3b467e05edc8375761"
+  },
+  {
+   "name": "violin",
+   "key": 62,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+   "sha": "81edb847a315aaab80bcb96b0531554e5dcd7683"
+  },
+  {
+   "name": "violin",
+   "key": 66,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+   "sha": "d8da392b5c5b778897eb9bc4e1e3ccb9cef06941"
+  },
+  {
+   "name": "violin",
+   "key": 69,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+   "sha": "06793268b9279f7cac16e997732515851e619173"
+  },
+  {
+   "name": "violin",
+   "key": 72,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+   "sha": "435b07a8821b1ce9bc2c3347faa2304e0075b4c7"
+  },
+  {
+   "name": "violin",
+   "key": 76,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+   "sha": "c365d0d634fe675af05e97a90f427c8ed2152d26"
+  },
+  {
+   "name": "violin",
+   "key": 79,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+   "sha": "6854ee3feb04c2ad33290768f4704dee8d73edc1"
+  },
+  {
+   "name": "violin",
+   "key": 83,
+   "lib": 0,
+   "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+   "sha": "a05d57ce0a3cf310aed9d9349c122a89e5394a0f"
+  },
+  {
+   "name": "viola",
+   "key": 48,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_C2_v1_rr1.wav",
+   "sha": "681e5aac2f7e7e79449609fd01edb99b9d7a9915"
+  },
+  {
+   "name": "viola",
+   "key": 52,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_E2_v1_rr1.wav",
+   "sha": "0e6395ddd69d3181dc79d4e0d8892d5f87e25c60"
+  },
+  {
+   "name": "viola",
+   "key": 55,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav",
+   "sha": "c6f1fcf03c6e58a8271de5241f9ebba587fde53f"
+  },
+  {
+   "name": "viola",
+   "key": 59,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav",
+   "sha": "cb78e06a28de6cef9418c397ad888c9c0c08d44e"
+  },
+  {
+   "name": "viola",
+   "key": 62,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_D3_v1_rr1.wav",
+   "sha": "215c51dec2a5a182f19c652e82a5f7214f964f0d"
+  },
+  {
+   "name": "viola",
+   "key": 65,
+   "lib": 0,
+   "path": "Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav",
+   "sha": "410d464cf9c4aaba28bc8f03209ff1381fb1122f"
+  },
+  {
+   "name": "pizz",
+   "key": 43,
+   "lib": 0,
+   "path": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+   "sha": "7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0"
+  },
+  {
+   "name": "pizz",
+   "key": 47,
+   "lib": 0,
+   "path": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav",
+   "sha": "a77d940699042d211e6e329d2331d95ca76842c8"
+  },
+  {
+   "name": "pizz",
+   "key": 50,
+   "lib": 0,
+   "path": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+   "sha": "602ef076ef3e60774a7a9d99450fbceaa7f4d24b"
+  },
+  {
+   "name": "pizz",
+   "key": 53,
+   "lib": 0,
+   "path": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+   "sha": "65b06f53a4d2c449f38b30a22aeea6bf1ce814af"
+  },
+  {
+   "name": "pizz",
+   "key": 57,
+   "lib": 0,
+   "path": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+   "sha": "3e1fec71b531697030215d70a51889260324a225"
+  },
+  {
+   "name": "bass",
+   "key": 30,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr1.wav",
+   "sha": "4e6933681d86ea908000d9319e01db9858b499e1"
+  },
+  {
+   "name": "bass",
+   "key": 31,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+   "sha": "219542998cac263bb0b5bd03ab02fd6bbdcb3d21"
+  },
+  {
+   "name": "bass",
+   "key": 34,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr1.wav",
+   "sha": "b5525c15a77e1871feb42f70cc17a6650aee4355"
+  },
+  {
+   "name": "bass",
+   "key": 36,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+   "sha": "eb8c1aa8049e386288b71b7678098352a0c8f037"
+  },
+  {
+   "name": "bass",
+   "key": 38,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav",
+   "sha": "623693ad1479a3e1da230fe62b8d012406412d86"
+  },
+  {
+   "name": "bass",
+   "key": 40,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
+   "sha": "1cada4277b16b2eb8b240d4a6da4bbd3aca989a0"
+  },
+  {
+   "name": "bass",
+   "key": 42,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav",
+   "sha": "757d0487bc7ad3461aac13cdce1999fabb3952b3"
+  },
+  {
+   "name": "bass",
+   "key": 44,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav",
+   "sha": "1b3774619e9ae958177bc6bd4429d32fbef0c0c8"
+  },
+  {
+   "name": "bass",
+   "key": 45,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+   "sha": "311a5027a127715530f1e723a21f7927d280d493"
+  },
+  {
+   "name": "bass",
+   "key": 49,
+   "lib": 0,
+   "path": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav",
+   "sha": "16b7ca596182a49fe693b81ed925df8d2fc1be59"
+  },
+  {
+   "name": "harp",
+   "key": 47,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_B1_mf.wav",
+   "sha": "bb26292fd8b4d4d7f95703c69667c8f2234eebc8"
+  },
+  {
+   "name": "harp",
+   "key": 50,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_D2_mf.wav",
+   "sha": "2a9d5a18ceb32459a29995a4e68e06c8f78dff5d"
+  },
+  {
+   "name": "harp",
+   "key": 53,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_F2_mf.wav",
+   "sha": "03c3ce65453dc79a0b36805126b57574ff7dc654"
+  },
+  {
+   "name": "harp",
+   "key": 57,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_A2_mf.wav",
+   "sha": "265383d75cb23b2882ca297e6c50908e3ec8247a"
+  },
+  {
+   "name": "harp",
+   "key": 60,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_C3_mf.wav",
+   "sha": "20e91e167e86132bb16601f682c90444779d8a23"
+  },
+  {
+   "name": "harp",
+   "key": 64,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_E3_mf.wav",
+   "sha": "5c6c7410ae0ff7800214931f9db9a7f52db5987e"
+  },
+  {
+   "name": "harp",
+   "key": 67,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_G3_mf.wav",
+   "sha": "a2f7fcc2bce81d039d9c0c529a94159f589f36e1"
+  },
+  {
+   "name": "harp",
+   "key": 71,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_B3_mf.wav",
+   "sha": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b"
+  },
+  {
+   "name": "harp",
+   "key": 74,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_D4_mf.wav",
+   "sha": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69"
+  },
+  {
+   "name": "harp",
+   "key": 77,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_F4_mf.wav",
+   "sha": "a1966639b165b623ac533270d616814cbc5389ef"
+  },
+  {
+   "name": "harp",
+   "key": 81,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_A4_mf.wav",
+   "sha": "acbece38a84e886cb5516e0f29d6ff5d38900fe1"
+  },
+  {
+   "name": "harp",
+   "key": 84,
+   "lib": 0,
+   "path": "Strings/Harp/KSHarp_C5_mf.wav",
+   "sha": "748b4b1366616972c2a22e81fc48a86178801c45"
+  },
+  {
+   "name": "bell",
+   "key": 79,
+   "lib": 0,
+   "path": "Percussion/Glock/glock_medium_G4.wav",
+   "sha": "a7d9ca6c68e4c56327d83f0653ee3e16e4810265"
+  },
+  {
+   "name": "bell",
+   "key": 84,
+   "lib": 0,
+   "path": "Percussion/Glock/glock_medium_C5.wav",
+   "sha": "db079c70946137f543820b6a6ac023d0afaac47c"
+  },
+  {
+   "name": "bell",
+   "key": 91,
+   "lib": 0,
+   "path": "Percussion/Glock/glock_medium_G5.wav",
+   "sha": "dbaf80bc3975016095de3a611a202b581931311c"
+  },
+  {
+   "name": "bell",
+   "key": 96,
+   "lib": 0,
+   "path": "Percussion/Glock/glock_medium_C6.wav",
+   "sha": "c02ff721d10eb3551372806653368f45ea5dc367"
+  },
+  {
+   "name": "horn",
+   "key": 53,
+   "lib": 0,
+   "path": "Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+   "sha": "90c68f7833a7aa2325dea7159aad8af4c9b13a76"
+  },
+  {
+   "name": "horn",
+   "key": 57,
+   "lib": 0,
+   "path": "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+   "sha": "d358aadfb3bb1e0f28ab742d96f5418dc750057b"
+  },
+  {
+   "name": "horn",
+   "key": 60,
+   "lib": 0,
+   "path": "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+   "sha": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573"
+  },
+  {
+   "name": "accordion",
+   "key": 59,
+   "lib": 1,
+   "path": "Button Accordion HN B3.flac",
+   "sha": "3541ba112c4150e887177ec19c4e87e64a30b0ad"
+  },
+  {
+   "name": "accordion",
+   "key": 62,
+   "lib": 1,
+   "path": "Button Accordion HN D4.flac",
+   "sha": "5fd62049ee69638336c660927d5322c5d243e980"
+  },
+  {
+   "name": "accordion",
+   "key": 66,
+   "lib": 1,
+   "path": "Button Accordion HN F#4.flac",
+   "sha": "4ef7cf4103bf6c9f77ea5ca23b4a4922b4b9824f"
+  },
+  {
+   "name": "accordion",
+   "key": 67,
+   "lib": 1,
+   "path": "Button Accordion HN G4.flac",
+   "sha": "e9296f78158a3a6cc9cab546990d926b7219e7fc"
+  },
+  {
+   "name": "accordion",
+   "key": 69,
+   "lib": 1,
+   "path": "Button Accordion HN A4.flac",
+   "sha": "d93695d46875f3deab0fde443bb081cb085dccd1"
+  },
+  {
+   "name": "accordion",
+   "key": 71,
+   "lib": 1,
+   "path": "Button Accordion HN B4.flac",
+   "sha": "5c24aa1abe98c75fa619666d7d0e2a30b399740b"
+  },
+  {
+   "name": "accordion",
+   "key": 72,
+   "lib": 1,
+   "path": "Button Accordion HN C5.flac",
+   "sha": "beccb7990b61362d2acfe813979abb825ab2e3ff"
+  },
+  {
+   "name": "accordion",
+   "key": 74,
+   "lib": 1,
+   "path": "Button Accordion HN D5.flac",
+   "sha": "b192d15d4e4bf8dd8e13915d822db39055e839b9"
+  },
+  {
+   "name": "accordion",
+   "key": 76,
+   "lib": 1,
+   "path": "Button Accordion HN E5.flac",
+   "sha": "a652d2cbf0502527ecd843df0e5c33e2aa85b184"
+  },
+  {
+   "name": "accordion",
+   "key": 78,
+   "lib": 1,
+   "path": "Button Accordion HN F#5.flac",
+   "sha": "5ddf0732df2fed83add3f6100157eb87775d0fca"
+  },
+  {
+   "name": "accordion",
+   "key": 79,
+   "lib": 1,
+   "path": "Button Accordion HN G5.flac",
+   "sha": "07f97732c2c0dfaf36e823489c842f272b26f4f8"
+  },
+  {
+   "name": "accordion",
+   "key": 81,
+   "lib": 1,
+   "path": "Button Accordion HN A5.flac",
+   "sha": "bf1562eeac2ed8cd80a5b541be00a24ecc380ec6"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "chef",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/chef/",
+    "download": "https://grab3d.com/dl/chef-rigged/chef-rigged.glb",
+    "sha256": "a3bfa8fe563daaf706d0b0296fa442ddee0b470484ecabf878f70c8a9590b665",
+    "original": 245171,
+    "triangles": 63160
+  },
+  {
+    "id": "chef-woman",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/chef-woman/",
+    "download": "https://grab3d.com/dl/chef-woman-rigged/chef-woman-rigged.glb",
+    "sha256": "e3ddd591521f15f6f3ab4c131176ba1a956e6f13a6914b6a85f9bc44a98a1b08",
+    "original": 299428,
+    "triangles": 62679
+  }
+]

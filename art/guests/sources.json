@@ -1,0 +1,72 @@
+[
+  {
+    "id": "teacher",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/teacher/",
+    "download": "https://grab3d.com/dl/teacher-rigged/teacher-rigged.glb",
+    "sha256": "c4af74d248629be783bd3a28500f4ac693cbfbe1e71934dbbb6805d564bf772a",
+    "original": 300000,
+    "nearby": 41598,
+    "distant": 14888
+  },
+  {
+    "id": "judge",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/judge/",
+    "download": "https://grab3d.com/dl/judge-rigged/judge-rigged.glb",
+    "sha256": "3353d4b183da553d36b6a09c5b349aaf0ac1703ddd664211e7cd7f5d0210d01a",
+    "original": 300000,
+    "nearby": 41600,
+    "distant": 14888
+  },
+  {
+    "id": "business-woman",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/business-woman/",
+    "download": "https://grab3d.com/dl/business-woman-rigged/business-woman-rigged.glb",
+    "sha256": "56b7f7e3917760cb7b86aa8ef4011940431fd8d379264472955f47b45d2cff0a",
+    "original": 300000,
+    "nearby": 41599,
+    "distant": 14887
+  },
+  {
+    "id": "businessman",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/businessman/",
+    "download": "https://grab3d.com/dl/businessman-rigged/businessman-rigged.glb",
+    "sha256": "f50a22d464f1a5a4d72422d5db5edd82b6f709c59d94789fc560e31c1bdff19b",
+    "original": 233099,
+    "nearby": 54499,
+    "distant": 30905
+  },
+  {
+    "id": "elderly-man",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/elderly-man/",
+    "download": "https://grab3d.com/dl/elderly-man-rigged/elderly-man-rigged.glb",
+    "sha256": "b81dc0c7ca87e38fafdfaa1a0493b3ab0aa644f330652560bee59127e2bb9842",
+    "original": 261926,
+    "nearby": 41600,
+    "distant": 26591
+  },
+  {
+    "id": "elderly-woman",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/elderly-woman/",
+    "download": "https://grab3d.com/dl/elderly-woman-rigged/elderly-woman-rigged.glb",
+    "sha256": "62345960beb594398aaaf2cb970076e88796fd39da00eb8de92b98965e6e7843",
+    "original": 300000,
+    "nearby": 41595,
+    "distant": 14884
+  },
+  {
+    "id": "man",
+    "license": "CC0-1.0",
+    "asset": "https://grab3d.com/models/characters/man/",
+    "download": "https://grab3d.com/dl/man-rigged/man-rigged.glb",
+    "sha256": "c41f2bfc62b03a8dd8fbae37d201d4c73bba3806678984c6895f59a7cbf22c4f",
+    "original": 244257,
+    "nearby": 41597,
+    "distant": 29411
+  }
+]

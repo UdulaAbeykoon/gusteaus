@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#13172c">
+ <title>Gusteau’s · A Pinch of Paris</title>
+ <style>/*STYLES*/</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+ <symbol id="menuIcon" viewBox="0 0 24 24"><path stroke="currentColor" fill="none" d="M9 5v14m6-14v14" stroke-linecap="round" stroke-width="3"/></symbol>
+</defs></svg>
+<canvas id="scene" tabindex="0" aria-label="Explore Paris. Move with WASD, jump with Space, climb into Linguini’s hat with Enter, cook with E, read kitchen orders with Tab and drag with the right mouse button to look around. Scroll to zoom and press Z to recenter. Press Escape for controls."></canvas>
+<main id="hud" hidden>
+ <div id="identity"><div class="logo" id="name">Gusteau’s</div><div id="quarter">La Cuisine</div></div>
+ <button id="pause" class="glass" aria-label="Pause and show controls" title="Pause and show controls (Esc)"><svg><use href="#menuIcon"/></svg></button>
+ <button id="checks" class="glass" hidden aria-haspopup="dialog" aria-controls="checkReader" title="Read the kitchen orders (Tab)">
+  <svg aria-hidden="true" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <path stroke-width="1.6" d="M4 4.5h16v18l-2.7-2-2.6 2-2.7-2-2.7 2-2.6-2-2.7 2Z"/>
+   <path stroke-width="1.45" d="M9 3h6v3H9zM8 10h8M8 13h8M8 16h5"/>
+  </svg>
+  <span><strong>Orders</strong><small hidden></small></span><kbd>Tab</kbd>
+ </button>
+ <section id="checkReader" hidden role="dialog" aria-modal="true" aria-label="Tonight’s kitchen orders" tabindex="-1">
+  <span id="checkLabel" aria-live="polite"></span>
+  <button id="putBack"><kbd>Q</kbd> <span>Back</span></button>
+  <button id="prevCheck" aria-label="Previous ticket"><span>‹</span><kbd>A</kbd></button>
+  <button id="nextCheck" aria-label="Next ticket"><kbd>D</kbd><span>›</span></button>
+  <p id="readout"><span id="checkStep"></span><button id="pinCheck"><kbd>E</kbd> <span>Pin order</span></button></p>
+ </section>
+ <div id="feedback" role="status"><strong></strong><span></span></div>
+ <div id="station" hidden aria-hidden="true"><i></i><span></span></div>
+ <div id="service" hidden>
+   <div id="course" hidden></div>
+   <div id="choices" hidden><span id="recipe"></span><div id="portions"><i></i></div></div>
+   <div id="orders"></div>
+ </div>
+ <div id="padlegend" hidden>Left stick to move &nbsp; · &nbsp; A to jump &nbsp; · &nbsp; X to sniff or swing &nbsp; · &nbsp; Menu to pause</div>
+ <div id="keys"><span><kbd>WASD</kbd> Move</span><span><kbd>Space</kbd> Jump</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>X</kbd> Sniff</span><span>Right-drag to look</span><span><kbd>Esc</kbd> More</span></div>
+</main>
+<div id="touch" hidden>
+  <div id="stick" aria-label="Move. Drag past the edge to sprint."><div id="stickpad"></div></div>
+  <button id="toque" hidden>Hat</button>
+  <button id="sample" hidden>Taste</button>
+  <button id="use" hidden>Use</button>
+  <button id="swing">Swing</button>
+  <button id="vault">Jump</button>
+  <button id="dive">Dive</button>
+</div>
+<div id="cover"><div class="loader">
+ <svg viewBox="0 0 300 128" fill="none" stroke="currentColor" aria-hidden="true">
+ <g stroke-width="1.7" stroke-linejoin="round"><path d="M3 117h294M12 114V83l15-10 16 10v15h6V67h5v28h14V79l9-8 10 8v22h23m80 0h23V88l14-15 14 15v10h17V76l9-7 12 7v37"/>
+ <path d="M114 116C145 79 146 48 150 5 154 48 155 79 186 116H173Q150 80 127 116ZM150 4v33m-8 26h16m-26 25h36M141 72l16-13m-13 0 16 14m-24 12 25-11m-23 0 25 11"/>
+ <path d="M37 59c-10-11 11-14 1-25m193 20c-7-7 6-9 3-16"/></g>
+ <path fill="currentColor" d="M100 26q0 13 13 13-13 0-13 13 0-13-13-13 13 0 13-13m91 11q0 9 9 9-9 0-9 9 0-9-9-9 9 0 9-9"/>
+ </svg>
+ <div class="logo">A Pinch of Paris</div>
+ <p id="loading">Lighting the kitchen</p><progress id="progress" max="100" value="8"></progress>
+ <button onclick="location.reload()" hidden id="fallback">Try again</button></div></div>
+<div id="shade" hidden></div>
+<aside hidden id="menu" aria-label="Pause, map and controls" role="dialog" aria-modal="true">
+ <div id="controls">
+  <header><div><span class="small">Paris · After hours</span><h2>A little breather</h2></div><button id="resume" title="Resume (Esc)">Resume <b>›</b></button></header>
+  <div id="settings">
+  <p id="objective">Pick a chef’s portrait to visit their station. Choose Linguini to climb into his hat and cook.</p>
+  <dl>
+   <div><dt>Move · Jump</dt><dd>W A S D &nbsp; · &nbsp; Space</dd></div>
+   <div><dt>Walk · Sprint</dt><dd>Hold C &nbsp; · &nbsp; Shift</dd></div>
+   <div><dt>Swing outside · Dive</dt><dd>Hold E &nbsp; · &nbsp; Q</dd></div>
+   <div><dt>Look · Zoom</dt><dd>Right-drag or arrows &nbsp; · &nbsp; Scroll</dd></div>
+   <div><dt>Hide controls · Sniff</dt><dd>H &nbsp; · &nbsp; Hold X</dd></div>
+   <div><dt>Linguini’s hat · Use</dt><dd>Enter · E</dd></div>
+   <div><dt>Choose · Leave station</dt><dd>A D · Q</dd></div>
+  </dl>
+  <p id="tip" class="tip">Keep moving against a surface to climb it. Jump while climbing to push off.</p>
+  <div class="actions">
+   <button id="sound" aria-pressed="false">Sound <kbd>M</kbd></button>
+   <button id="score" aria-pressed="false">Music <kbd>I</kbd></button>
+   <button id="sun" aria-pressed="false">Sunset <kbd>N</kbd></button>
+   <button id="paint" aria-pressed="false">Painted <kbd>B</kbd></button>
+   <button id="fullscreen" aria-pressed="false">Fullscreen <kbd>F</kbd></button>
+   <button id="centre">Reset camera <kbd>Z</kbd></button>
+   <button id="graphics" title="Change resolution between Auto, Fine and Fast">Detail <span id="resolution">Auto</span></button>
+   <button id="blur" aria-pressed="true">Motion blur</button>
+  </div>
+  <div class="where">Explore Paris</div>
+  <div class="actions destinations">
+   <button id="bistro">Kitchen <kbd>K</kbd></button>
+   <button id="salon">Dining room <kbd>J</kbd></button>
+   <button id="copper">Window counter <kbd>L</kbd></button>
+   <button id="trolley">Service trolley <kbd>1</kbd></button>
+   <button id="rooftop">Rooftops <kbd>R</kbd></button>
+   <button id="awning">Awning <kbd>4</kbd></button>
+   <button id="street">Street <kbd>G</kbd></button>
+   <button id="canal">Canal <kbd>3</kbd></button>
+   <button id="seine">Seine <kbd>U</kbd></button>
+   <button id="esplanade">Tower gardens <kbd>T</kbd></button>
+   <button id="summit">Summit <kbd>V</kbd></button>
+   <button id="butte">Montmartre <kbd>O</kbd></button>
+   <button id="belvedere">Bell tower <kbd>Y</kbd></button>
+   <button id="bateau">Riverboat <kbd>2</kbd></button>
+  </div>
+  </div>
+ </div>
+ <section id="atlas" aria-label="Travel map">
+  <div class="cartouche">
+    <svg aria-hidden="true" viewBox="0 0 100 58" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none">
+     <g stroke-width="1.8"><path d="M33 42c-22-3-12-27 1-20C34 1 65 1 65 22 79 14 88 39 67 42l-1 9q-16 6-32 0Z"/>
+     <path d="M33 42q17 5 34 0M34 47q16 5 32 0M40 43l-3-14m10 15-1-13m7 13 1-13m6 12 3-14M39 22q1-8 10-10"/>
+     <path d="M4 48q11 2 19 4M6 42q9-1 18 7m-12-2q-4-1-7-5m18 10q-8 3-13-1M96 48q-11 2-19 4m17-10q-9-1-18 7m12-2q4-1 7-5m-18 10q8 3 13-1"/></g>
+     <path d="M14 28v10m-4-5h8m64-2v7m-3-3h6M72 5v11m-4-6h8"/>
+    </svg>
+    <h2 id="leafTitle">Gusteau’s</h2>
+    <div id="leafNumber" class="small">Plan Nº 1</div>
+  </div>
+  <nav id="leaves" aria-label="Map scale">
+    <button data-leaf="0" aria-pressed="true">Restaurant</button>
+    <button data-leaf="1" aria-pressed="false">Streets</button>
+    <button data-leaf="2" aria-pressed="false">City</button>
+  </nav>
+  <nav id="brigade" aria-label="Visit a chef"></nav>
+  <div id="plate">
+   <canvas id="atlasArt" aria-label="A map of the playable world"></canvas>
+   <div id="locations"></div>
+  </div>
+  <div class="legend">
+    <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L3 21l9-5 9 5Z" fill="currentColor" transform="rotate(32 12 12)"/></svg> <b id="here">You</b></span>
+    <span id="atlasGuide">Choose a name to travel</span>
+  </div>
+ </section>
+</aside>
+<noscript>Enable JavaScript to explore Paris.</noscript>
+<script>/*GAME*/</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14171e">
+<title>Shot study · A Pinch of Paris</title>
+<style>/*STYLES*/</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="mark" viewBox="0 0 42 42"><g fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M10 28 9 21C-1 19 1 5 13 9 15-1 27 0 29 9 40 4 44 19 33 21L32 28M11 32Q21 29 31 32L30 37Q21 35 12 37ZM16 18 17 25M26 18 25 25M21 14V24"/></g></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></symbol>
+ <symbol id="previous" viewBox="0 0 24 24"><path d="M6 5v14m13-14v14L8 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+ <symbol id="start" viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5Z" fill="currentColor"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M7 4v16m10-16v16" stroke="currentColor" stroke-width="4"/></symbol>
+</svg>
+<header><nav><a href="#top" class="wordmark"><svg><use href="#mark"/></svg>A Pinch of Paris</a>
+  <div class="jump"><a href="#review">Shot study</a><a href="#scale">Scale</a><a href="#notes">Production</a></div>
+  <a class="cta" href="Paris.html">Play<span> in the kitchen</span><svg><use href="#arrow"/></svg></a></nav>
+</header>
+<main id="top">
+<section id="review">
+ <div class="edit">
+  <div class="viewer">
+   <div class="captions"><span><i></i>Source recording</span><span><i></i><span id="gameLabel">Game capture</span></span></div>
+   <div id="monitor">
+    <div class="frame source"><video id="film" aria-label="Silent copy of your screen recording" muted playsinline preload="auto"></video></div>
+    <div class="frame game"><img id="still" alt="Matching moment rendered in the game"><canvas id="outlines" width="514" height="902" aria-label="Overlaid silhouettes of the source and playable rat"></canvas></div>
+    <div class="wipe"><div></div><input id="split" aria-label="Reveal the game capture from the right" type="range" min="0" max="100" value="50"></div>
+   </div>
+   <div class="deck">
+    <button id="back" title="Previous source frame" aria-label="Previous source frame"><svg><use href="#previous"/></svg></button>
+    <button id="play" title="Play recording" aria-label="Play recording"><svg><use href="#start"/></svg></button>
+    <button id="next" title="Next source frame" aria-label="Next source frame"><svg class="right"><use href="#previous"/></svg></button>
+    <div class="track"><svg viewBox="0 0 748 44" preserveAspectRatio="none"><path id="graph"/></svg><div id="line"></div><input type="range" id="seek" aria-label="Source frame" min="0" max="748"></div>
+    <output id="time" for="seek"></output>
+    <select aria-label="Playback speed" id="speed"><option value=".25">¼×</option><option value=".5" selected>½×</option><option value="1">1×</option></select>
+   </div>
+  </div>
+  <div class="context">
+   <div class="row">
+    <div class="label" id="location"></div>
+    <div class="switch"><button id="pair" aria-pressed="true">Pair</button><button id="over" aria-pressed="false">Wipe</button><button id="shape" aria-pressed="false" title="Compare the player silhouette with the recording">Shape</button></div>
+   </div>
+   <div class="details">
+    <div class="index"><span id="number"></span><span> / 17</span><span id="counter"></span></div>
+    <h1 id="beat"></h1>
+    <p id="note"></p>
+    <a id="go" href="Paris.html">Play this route <svg><use href="#arrow"/></svg></a>
+    <p id="move"></p>
+   </div>
+   <div class="measure">
+    <div class="row"><span>Rat’s share of the frame</span><span id="stamp"></span></div>
+    <div id="barRef" class="bar"><span>Source</span><div><i></i></div><strong></strong></div>
+    <div id="barGame" class="bar"><span>Game</span><div><i></i></div><strong></strong></div>
+    <div id="shared" hidden><strong id="ratio"></strong><span>Shared silhouette</span></div>
+    <small id="explanation">Approximate silhouette area at the selected marker. <a href="#method">Method</a></small>
+   </div>
+  </div>
+ </div>
+ <div class="strip-head"><span class="label">Sequence</span><span>Choose a frame to compare it with a moment from the game.</span></div>
+ <div id="contact" aria-label="Shot markers"></div>
+ <div class="legend"><span>514 × 902 &nbsp; · &nbsp; 749 source frames &nbsp; · &nbsp; Variable frame rate</span><span>Play advances the recording. The game still changes at each marker.</span></div>
+</section>
+</main>
+<div class="paper">
+<section id="scale">
+ <span class="label">01 &nbsp; / &nbsp; Proportions</span>
+ <h2>At rat height</h2>
+ <div class="two wide">
+  <figure><img src="@@hero@@" alt="Three-quarter view of the playable blue-grey rat"><figcaption>Captured in the browser. A change in lens distance can make the rat appear larger without changing the model.</figcaption></figure>
+  <div>
+   <p>One world unit is one metre. Set a plate down next to the rat and the rim should extend just beyond the nose and rump. At full stretch, the kitchen worktop stands more than four rats high.</p>
+   <div id="sizes"></div>
+   <small id="roomSize"></small>
+  </div>
+ </div>
+ <div class="gallery">
+  <a href="Paris.html"><img src="@@start@@" alt="Copper pots and a polished prep table in the kitchen"><span>Kitchen <kbd>K</kbd></span></a>
+  <a href="Paris.html?place=dining"><img src="@@dine@@" alt="Tall drapery and warm chandeliers in the dining room"><span>Dining room <kbd>J</kbd></span></a>
+  <a href="Paris.html?place=home"><img src="@@home@@" alt="Snow and the tower seen from the playable roof"><span>Rooftops <kbd>R</kbd></span></a>
+  <a href="Paris.html?place=park"><img src="@@plaza@@" alt="The iron tower seen from the Champ de Mars"><span>Champ de Mars <kbd>T</kbd></span></a>
+ </div>
+</section>
+<section id="notes"><span class="label">02 &nbsp; / &nbsp; Production</span>
+ <h2>From the pass to Paris</h2>
+ <div class="columns">
+ <div><h3>The restaurant</h3>
+ <p><a href="https://www.pixar.com/ratatouille">Pixar’s production account</a> and <a href="https://www.animationartconservation.com/ratatouille.html">Harley Jessup’s interview</a> informed the view from the floor. A row of chair legs reads like a colonnade at that height. From the worktop you can see the upper half of the same room.</p>
+ <p>The <a href="https://3dwarehouse.sketchup.com/model/c568db786cac8ff9576f40b024c071cc/Ratatouille-Gusteaus-Kitchen-3D">SketchUp model by Koen J.</a> served as a visual reference. The walls, copper stations and adjoining dining room use new geometry with a shared floor plan for movement and lighting. The connection to the rooftops and the lift are inventions for free roam.</p>
+ <p>The <a href="https://livlily.blogspot.com/2012/09/ratatouille-2007-concept-art.html">concept paintings</a> informed the canopy profiles. The lamps, red curtains and plaster arches draw on the <a href="https://www.emol.org/film/archives/ratatouille/productionnotes.html">production notes</a> and <a href="https://www.straight.com/article-150303/expert-lighting-makes-rat-tale">Sharon Calahan’s lighting interview</a>.</p></div>
+ <div><h3>The tools</h3>
+ <p><a href="https://github.com/wrong-nebula/sculta">Sculta</a> works well for rigid objects. The kitchen uses a copper pot made with the CLI. It has five closed parts, including the rim and handles. Its <a href="https://github.com/wrong-nebula/sculta/blob/main/docs/reference/language-and-formats.md">format guide</a> explains the limits of a rigged GLB round trip.</p>
+ <p>The rat starts with an editable <a href="https://docs.blender.org/manual/en/5.1/advanced/command_line/arguments.html">Blender</a> sculpture. Three.js controls its face, paws, fur and articulated tail at runtime. The build runs Blender from a script. <a href="https://www.blender.org/lab/mcp-server/">Blender MCP</a> is optional for live editing.</p>
+ <p>The two base cooks come from Grab3D’s <a href="https://grab3d.com/models/characters/chef/">chef</a> and <a href="https://grab3d.com/models/characters/chef-woman/">chef woman</a>. They are AI-assisted CC0 assets, adapted with hand poses and runtime arm controls. Material scans come from <a href="https://polyhaven.com/license">Poly Haven</a>.</p></div>
+ <div><h3>Movement and light</h3>
+ <p>Movement takes cues from <a href="https://x.com/earthtojake/status/2131870709098107222">Jake’s post</a> and his <a href="https://25d.earthtojake.com/">playable demo</a>. I couldn’t confirm the demo’s engine. This build uses <a href="https://threejs.org/docs/pages/WebGLRenderer.html">Three.js and WebGL 2</a>. The camera follows the actual jump, grip and release. Drag to take over the view.</p>
+ <p><a href="https://graphics.pixar.com/library/500MillionHairs/paper.pdf">David Ryu’s notes on rendering hair</a> explain how the film team chose where to spend detail. The game grows tapered strands over a coloured undercoat, with less movement around the eyes and toes.</p>
+ <p>Light probes capture amber bounce inside. The treatment of the metal takes cues from <a href="https://graphics.pixar.com/library/SoftReflections/paper.pdf">Pixar’s study of soft reflections</a>. A reflection pass picks up the windows in wet slate and steel. Exposure, focus and subtle bloom carry the scene from snow into the restaurant.</p>
+ <p>The tower uses its <a href="https://www.toureiffel.paris/fr/le-monument/chiffres-cle">published dimensions</a>. The neighbourhoods form an imagined winter Paris, with shortcuts for play. The restaurant is an interpretation. These comparisons document where framing, geometry and materials still differ from the recording.</p></div>
+ </div>
+</section>
+<section id="method">
+ <span class="label">03 &nbsp; / &nbsp; Measurement</span><h2>Reading the comparison</h2>
+ <div class="columns">
+  <div><h3>Recording</h3><p>The silent study copy preserves all 749 presentation timestamps across 14.372 seconds of video. The strip below the image shows the mean absolute change in luminance from one frame to the next. Its largest peak is the roof cut at 3.55 seconds.</p></div>
+  <div><h3>Character area</h3><p>On the left, <a href="https://huggingface.co/docs/transformers/model_doc/sam2_video">SAM 2</a> estimates the silhouette from marked points. On the right, an isolated render of the posed 3D mesh estimates its projection before post-processing. Fine hairs, motion blur, foreground objects and hidden limbs affect the comparison. I traced missing sections of the face, limbs and tail in shots 10–14. The table also gives the unaltered model score for comparison. The dark shadow still merges with the rat in shots 4 and 5. The first outline includes the leaf removed from play.</p></div>
+  <div><h3>Timing</h3><p>The seventeen pairs match actions by eye. Each game image comes from a controllable run or gesture at a fixed 60 Hz simulation step. Player speed and route can change the timing. Equal areas do not imply a pixel match. Only this local study contains the recording.</p></div>
+ </div>
+ <p class="explain"><strong>Shape</strong> compares both outlines at a marker, even if the video is between markers. Blue marks the recording alone, gold the game alone and ivory the area they share. Overlap measures the shared pixels as a percentage of all pixels covered by either silhouette. It measures the pose and framing only.</p>
+ <details><summary>All seventeen measurements</summary><div class="table"><table><thead><tr><th>Shot</th><th>Source time</th><th>Game time</th><th>Source area</th><th>Game area</th><th>Overlap</th><th>Before tracing</th><th>Centre in source</th><th>Centre in game</th></tr></thead><tbody id="rows"></tbody></table></div><small>Game time starts at the chosen shortcut. Centre coordinates run from the top left in percent of image width and height.</small></details>
+</section>
+</div>
+<footer><a class="wordmark" href="#top"><svg><use href="#mark"/></svg>A Pinch of Paris</a><a href="Paris.html">Play the game <svg><use href="#arrow"/></svg></a></footer>
+<script>/*STUDY*/</script>
+</body></html>

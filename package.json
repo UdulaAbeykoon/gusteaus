@@ -1,0 +1,36 @@
+{
+  "name": "a-pinch-of-paris",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "web": "node tools/web.mjs",
+    "build": "node tools/city.mjs && node tools/study.mjs",
+    "package": "node tools/city.mjs && python3 tools/package.py",
+    "city": "node tools/city.mjs",
+    "light": "node tools/bake-light.mjs",
+    "checkCity": "node tools/city-check.mjs",
+    "test": "node --test tools/*.test.mjs",
+    "check": "node tools/city-check.mjs && node tools/check-study.mjs",
+    "touch": "node tools/city-check.mjs touch webkit",
+    "study": "node tools/study.mjs",
+    "captures": "node tools/city-shots.mjs && node tools/inspect-city.mjs && node tools/set-tour.mjs",
+    "checkStudy": "node tools/check-study.mjs"
+  },
+  "dependencies": {
+    "cannon-es": "0.20.0",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.4.1",
+    "@gltf-transform/extensions": "4.4.1",
+    "@gltf-transform/functions": "4.4.1",
+    "esbuild": "0.27.7",
+    "meshoptimizer": "1.1.1",
+    "playwright": "1.62.1",
+    "sculta-3d": "0.4.6",
+    "sharp": "0.34.5",
+    "three-mesh-bvh": "0.10.1"
+  }
+}

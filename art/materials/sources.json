@@ -1,0 +1,325 @@
+[
+  {
+    "source": "https://polyhaven.com/a/roof_slates_02",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/roof_slates_02_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_diff_2k.jpg",
+        "md5": "df809f221c9f39917dc77d19ba632d07",
+        "originalMd5": "2bd2c8593d8cbaea04878203be4bc7ad"
+      },
+      "nor_gl": {
+        "file": "art/materials/roof_slates_02_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_nor_gl_2k.jpg",
+        "md5": "817e3b285c6e1f4318ca17f702c78d1a",
+        "originalMd5": "1256041f95f300753b867934324c7b91"
+      },
+      "arm": {
+        "file": "art/materials/roof_slates_02_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_slates_02/roof_slates_02_arm_2k.jpg",
+        "md5": "53abfb5dfa654e446a9897a8f7941250",
+        "originalMd5": "956eb0bc1bea3356195f298b8458ef4c"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/snow_02",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/snow_02_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_diff_1k.jpg",
+        "md5": "81e6673977608f17b71f861a0451cad2",
+        "originalMd5": "fc54766c6b36ff298699115a619d440b"
+      },
+      "nor_gl": {
+        "file": "art/materials/snow_02_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_nor_gl_1k.jpg",
+        "md5": "19144df452da1005d9388ae8d5cc6e4a",
+        "originalMd5": "f16b5701f9ad521cdd6af10c1d6d2b48"
+      },
+      "arm": {
+        "file": "art/materials/snow_02_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_arm_1k.jpg",
+        "md5": "952a0890110b2291bc9aa286c19d82be",
+        "originalMd5": "701fa0f0fa36bc69f3a8f3cde0ad2d95"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/cobblestone_floor_08_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_diff_1k.jpg",
+        "md5": "b319cda16b5ae6ae4a90e138a93abc2d",
+        "originalMd5": "bb640125356d18e3ad8515b9d5bfccef"
+      },
+      "nor_gl": {
+        "file": "art/materials/cobblestone_floor_08_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_1k.jpg",
+        "md5": "7868a6b787304b601cdb0da2e898c23b",
+        "originalMd5": "7a90780c7c49a1307e928d4d32c4773c"
+      },
+      "arm": {
+        "file": "art/materials/cobblestone_floor_08_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_arm_1k.jpg",
+        "md5": "1e262dd42b42e40ee29b0510f7af2425",
+        "originalMd5": "23e72b4638e0f6fe990a9a9b36ff31e0"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/red_brick_03",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/red_brick_03_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg",
+        "md5": "3f2b44cb2331a1c0242c8f480bc67ccb",
+        "originalMd5": "d157c6d6dd774762b4269927a87fe9b5"
+      },
+      "nor_gl": {
+        "file": "art/materials/red_brick_03_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+        "md5": "919031989afc8f3109bb5c20e0ee6d4d",
+        "originalMd5": "e89ce432d9160edb7c902f901756865f"
+      },
+      "arm": {
+        "file": "art/materials/red_brick_03_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_arm_1k.jpg",
+        "md5": "494586270e488b02ce23e06bd98960c9",
+        "originalMd5": "1b5472dd06888c7cf7db63e692e03978"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/weathered_brown_planks",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/weathered_brown_planks_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+        "md5": "3b80fd0dcf309f60be627ec669880059",
+        "originalMd5": "e2fbdf7ed402e272e33e3f7ba707cf69"
+      },
+      "nor_gl": {
+        "file": "art/materials/weathered_brown_planks_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+        "md5": "63920d9a444df016bd05d7dbe6f75aa3",
+        "originalMd5": "1180a2ce3566529b25128252e02bd049"
+      },
+      "arm": {
+        "file": "art/materials/weathered_brown_planks_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg",
+        "md5": "ffe0d8121c46f3bc234576c9387b58f5",
+        "originalMd5": "be352d1156f18f438a44b290b494192e"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/patterned_slate_tiles",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/patterned_slate_tiles_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_slate_tiles/patterned_slate_tiles_diff_1k.jpg",
+        "md5": "65cc908127f4bb8b0ae1c25993de82a1",
+        "originalMd5": "dfb419d9f080a2c9f3aafa5fe1222702"
+      },
+      "nor_gl": {
+        "file": "art/materials/patterned_slate_tiles_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_slate_tiles/patterned_slate_tiles_nor_gl_1k.jpg",
+        "md5": "54e3edb63746a5d60bf5203183d35b5e",
+        "originalMd5": "6324091b11dfb145010e291afe407fb2"
+      },
+      "arm": {
+        "file": "art/materials/patterned_slate_tiles_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_slate_tiles/patterned_slate_tiles_arm_1k.jpg",
+        "md5": "7c01b6a2dd8079218b58b1301b54ee40",
+        "originalMd5": "bc8bca89f649ff254c7fe2c399f4ae7f"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/kitchen_wood",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/kitchen_wood_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/kitchen_wood/kitchen_wood_diff_1k.jpg",
+        "md5": "891d1a1f506edfb4306153a5ed623f6c",
+        "originalMd5": "e7e721ebed8ad133cdeb8273a1f104ef"
+      },
+      "nor_gl": {
+        "file": "art/materials/kitchen_wood_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/kitchen_wood/kitchen_wood_nor_gl_1k.jpg",
+        "md5": "9790cbcc1d2a87fb416d65df43474d35",
+        "originalMd5": "789462d0508ec29062941d10bca184af"
+      },
+      "arm": {
+        "file": "art/materials/kitchen_wood_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/kitchen_wood/kitchen_wood_arm_1k.jpg",
+        "md5": "f14b3beb028e5ec8114f2d472a7b224d"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/lacquered_cherry_wood",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/lacquered_cherry_wood_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_diff_1k.jpg",
+        "md5": "737230774b17df025d424da32532e034",
+        "originalMd5": "4e72bd6e1f2eff09528a50dc297d9a6c"
+      },
+      "nor_gl": {
+        "file": "art/materials/lacquered_cherry_wood_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_nor_gl_1k.jpg",
+        "md5": "93b120a7188116d33a465ff641da2130",
+        "originalMd5": "3a29aa58639aa9c1ac757334da4ac1c1"
+      },
+      "arm": {
+        "file": "art/materials/lacquered_cherry_wood_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_arm_1k.jpg",
+        "md5": "ca68e9ae63893aa6b3610334142772fe"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/marble_01",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/marble_01_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_diff_1k.jpg",
+        "md5": "e13df41df37e05b924cc4968d48c3b6c",
+        "originalMd5": "04325ced5018eb8a2e598a4ef69cb176"
+      },
+      "nor_gl": {
+        "file": "art/materials/marble_01_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_nor_gl_1k.jpg",
+        "md5": "fa073d722cde733c1bd6cc6e8897c8e3"
+      },
+      "arm": {
+        "file": "art/materials/marble_01_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_arm_1k.jpg",
+        "md5": "51017a4e4f320c3b58763c66727d89c1"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/long_white_tiles",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/long_white_tiles_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/long_white_tiles/long_white_tiles_diff_1k.jpg",
+        "md5": "49f7e4c3a0afd9a8ca3df5ac75747353"
+      },
+      "nor_gl": {
+        "file": "art/materials/long_white_tiles_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/long_white_tiles/long_white_tiles_nor_gl_1k.jpg",
+        "md5": "7837ef3d13258d6ee2bf9ee928d48152"
+      },
+      "arm": {
+        "file": "art/materials/long_white_tiles_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/long_white_tiles/long_white_tiles_arm_1k.jpg",
+        "md5": "cda98233f872f7c6047482daf200ee64"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/velour_velvet",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/velour_velvet_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_diff_1k.jpg",
+        "md5": "7211efd67f8b3cf5d0ca13130a1fd409",
+        "originalMd5": "fa3a7ef3606bf7591b8f8577992e7228"
+      },
+      "nor_gl": {
+        "file": "art/materials/velour_velvet_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_nor_gl_1k.jpg",
+        "md5": "4d3a7bb1af9647abcfec4e215ed4d3a7",
+        "originalMd5": "41009a399cb4d45e44636a515cd4c8c8"
+      },
+      "arm": {
+        "file": "art/materials/velour_velvet_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_arm_1k.jpg",
+        "md5": "e166716e35d4a35cf9582dba66629e8c"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/quatrefoil_jacquard_fabric_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_diff_1k.jpg",
+        "md5": "0887cc5db4c957e7bad7720a0c31d43c",
+        "originalMd5": "0321f1c1d7126400feb8cb2955561f62"
+      },
+      "nor_gl": {
+        "file": "art/materials/quatrefoil_jacquard_fabric_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_nor_gl_1k.jpg",
+        "md5": "9340d1f4a8816276b789879ed2284079",
+        "originalMd5": "e723cab89822a7af4c60501e3ea675e4"
+      },
+      "arm": {
+        "file": "art/materials/quatrefoil_jacquard_fabric_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_arm_1k.jpg",
+        "md5": "73b42d9085d1837f63b19a1423e49625"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/metal_plate",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/metal_plate_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+        "md5": "bd9daf4c04046ca392a38b8df955ed26"
+      },
+      "nor_gl": {
+        "file": "art/materials/metal_plate_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+        "md5": "d379e66130ad6ccff217ac9b13de935d"
+      },
+      "arm": {
+        "file": "art/materials/metal_plate_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_arm_1k.jpg",
+        "md5": "13f064ffa4863a4170d902f675eb022e"
+      }
+    }
+  },
+  {
+    "source": "https://polyhaven.com/a/herringbone_parquet",
+    "license": "CC0",
+    "maps": {
+      "Diffuse": {
+        "file": "art/materials/herringbone_parquet_Diffuse.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_diff_1k.jpg",
+        "md5": "881512683354a1eed80287c77b7a7351",
+        "originalMd5": "dae9d3dd6d8a2c2e387da22fd8228265"
+      },
+      "nor_gl": {
+        "file": "art/materials/herringbone_parquet_nor_gl.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_nor_gl_1k.jpg",
+        "md5": "e191f3827c0214e3dcf8b74dc2e101e5",
+        "originalMd5": "c0a64eb61ea44add715c6fe29b958adf"
+      },
+      "arm": {
+        "file": "art/materials/herringbone_parquet_arm.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_arm_1k.jpg",
+        "md5": "0c5a18f599282509ae37e2f0bcc4e492"
+      }
+    }
+  }
+]

@@ -195,6 +195,8 @@ Vercel builds the private repository from its root with `npm run web` and publis
 
 The offline edition and `npm start` still use `Paris.html`.
 
+After `npm run city`, run `npm run checkWeb -- https://gusteaus.udulaa.com/` to compare 11 scenes against the offline game in installed Chrome. Add `--webkit` for Playwright WebKit. The check saves screenshots and transfer timings in `checks/webqa/` and flags duplicate assets or music requests on startup.
+
 ## Credits and production notes
 
 * [Three.js](https://threejs.org/), [meshoptimizer](https://github.com/zeux/meshoptimizer) and [cannon-es](https://github.com/pmndrs/cannon-es) provide rendering, mesh decoding and rigid body physics. Their notices are embedded in the game.
